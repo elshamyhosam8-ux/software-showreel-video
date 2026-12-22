@@ -1,0 +1,26 @@
+{
+  "name": "software-showreel-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A vertical Remotion showreel for Hossam Abdelmoneim Abdelazim",
+  "scripts": {
+    "prepare:avatar": "node scripts/prepare-avatar.mjs",
+    "pretypecheck": "npm run prepare:avatar",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run prepare:avatar && remotion bundle src/index.ts --out-dir build",
+    "render": "npm run prepare:avatar && node scripts/render.mjs",
+    "render:still": "npm run prepare:avatar && remotion still src/index.ts Showreel out/showreel.png --frame=600"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

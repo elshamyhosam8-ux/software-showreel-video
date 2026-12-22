@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="920" viewBox="0 0 640 920">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#47360c"/>
+      <stop offset="1" stop-color="#101012"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#facc15"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="920" rx="300" fill="url(#glow)"/>
+  <rect x="7" y="7" width="626" height="906" rx="293" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <circle cx="320" cy="340" r="115" fill="#facc15" fill-opacity=".09" stroke="#facc15" stroke-opacity=".55" stroke-width="2"/>
+  <text x="320" y="375" fill="#fff8e7" font-family="Arial, sans-serif" font-size="94" font-weight="700" text-anchor="middle">H</text>
+  <text x="320" y="570" fill="#facc15" font-family="Arial, sans-serif" font-size="27" letter-spacing="5" text-anchor="middle">HOSSAM</text>
+</svg>

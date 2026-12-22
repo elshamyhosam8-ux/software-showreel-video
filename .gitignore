@@ -1,0 +1,6 @@
+node_modules/
+out/
+build/
+public/avatar.png
+.DS_Store
+npm-debug.log*
